@@ -1,0 +1,104 @@
+.root {
+    -fx-font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
+}
+.sidebar {
+    -fx-background-color: #F0F2F5;
+    -fx-border-color: #E5E7EB;
+    -fx-border-width: 0 1 0 0;
+}
+.main-chat {
+    -fx-background-color: #FAFAFA;
+}
+.header-bar {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E5E7EB;
+    -fx-border-width: 0 0 1 0;
+}
+.teal-button {
+    -fx-background-color: #00796B;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+.teal-button:hover {
+    -fx-background-color: #006055;
+}
+.chat-scroll-pane {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+    -fx-border-color: transparent;
+}
+.chat-scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+.message-bubble-me {
+    -fx-background-color: #00796B;
+    -fx-text-fill: white;
+    -fx-padding: 12 16;
+    -fx-background-radius: 12 0 12 12;
+    -fx-font-size: 13px;
+}
+.message-bubble-other {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #333333;
+    -fx-padding: 12 16;
+    -fx-background-radius: 0 12 12 12;
+    -fx-font-size: 13px;
+    -fx-border-color: #E5E7EB;
+    -fx-border-radius: 0 12 12 12;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.05), 5, 0, 0, 2);
+}
+.message-bubble-server {
+    -fx-background-color: #FFEDD5;
+    -fx-text-fill: #9A3412;
+    -fx-padding: 6 12;
+    -fx-background-radius: 15;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+.input-area {
+    -fx-background-color: #FAFAFA;
+}
+.input-field-container {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E5E7EB;
+    -fx-border-radius: 20;
+    -fx-background-radius: 20;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.02), 5, 0, 0, 2);
+}
+.input-field {
+    -fx-background-color: transparent;
+    -fx-text-fill: #333333;
+}
+.input-field:focused {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+.avatar {
+    -fx-background-color: #1F2937;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-background-radius: 18;
+    -fx-alignment: center;
+}
+.user-list {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+.user-list .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #333333;
+    -fx-padding: 5;
+}
+.user-list .list-cell:empty {
+    -fx-background-color: transparent;
+}
+.user-list .list-cell:filled:hover {
+    -fx-background-color: #E5E7EB;
+    -fx-background-radius: 8;
+}
+.user-list .list-cell:selected {
+    -fx-background-color: #D1D5DB;
+    -fx-background-radius: 8;
+}
